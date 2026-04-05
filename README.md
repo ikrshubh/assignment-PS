@@ -1,11 +1,11 @@
-🎬 Movie Ticket Booking Platform (`movieTicketBookingApp`)
+🎬 Movie Ticket Booking Platform 
 
-A simplified backend implementation of a movie ticket booking platform built with Java, Spring Boot, and PostgreSQL (or H2 for quick start).
+The implementation of current app aims to achieve the functionalities of a movie booking system keeping in mind multiple use cases. It uses Java, Spring Boot, Maven and H2.
 
 ✅ Highlights
-- Layered architecture
-- Clean domain modeling
-- Transactional booking flow
+- Architecture (Client -> Controller -> Service -> Repository -> DB) Layers
+- Domain modelling 
+- Handles booking flow
 - Swagger UI for API exploration
 - H2 in-memory profile for fast local runs
 
